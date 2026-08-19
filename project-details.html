@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Case Study | Aarefa Rizwan</title>
+  <meta name="description" content="In-depth technical case study, architectural overview, problem formulation, and key results.">
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar-custom">
+    <div class="container d-flex align-items-center justify-content-between">
+      <a href="index.html" class="brand-logo">
+        AAREFA<span class="accent-dot"></span>
+      </a>
+
+      <div class="d-none d-lg-flex align-items-center gap-1 navbar-nav-desktop">
+        <a href="index.html" class="nav-link-custom">HOME</a>
+        <a href="about.html" class="nav-link-custom">ABOUT</a>
+        <a href="projects.html" class="nav-link-custom active">PROJECTS</a>
+        <a href="skills.html" class="nav-link-custom">SKILLS</a>
+        <a href="certificates.html" class="nav-link-custom">CERTIFICATES</a>
+        <a href="contact.html" class="nav-link-custom">CONTACT</a>
+        <a href="resume.html" class="nav-link-custom">RESUME</a>
+      </div>
+
+      <div class="d-flex align-items-center gap-3">
+        <a href="projects.html" class="btn-secondary-custom" style="padding:0.45rem 1.1rem; font-size:0.85rem;">
+          ← Back To Projects
+        </a>
+        <button class="mobile-menu-toggle" aria-label="Toggle menu">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-nav-overlay">
+    <a href="index.html" class="mobile-nav-link">HOME</a>
+    <a href="about.html" class="mobile-nav-link">ABOUT</a>
+    <a href="projects.html" class="mobile-nav-link active">PROJECTS</a>
+    <a href="skills.html" class="mobile-nav-link">SKILLS</a>
+    <a href="certificates.html" class="mobile-nav-link">CERTIFICATES</a>
+    <a href="contact.html" class="mobile-nav-link">CONTACT</a>
+    <a href="resume.html" class="mobile-nav-link">RESUME</a>
+  </div>
+
+  <main style="padding-top: 8rem; min-height: 85vh;">
+    <div class="container" id="case-study-content">
+      <!-- Content populated dynamically by inline script below -->
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-custom">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+        <div>
+          <span class="brand-logo" style="font-size:1.1rem;">AAREFA RIZWAN</span>
+          <p class="text-muted small m-0 mt-1">Building modern, responsive digital software experiences.</p>
+        </div>
+        <div class="d-flex align-items-center gap-4">
+          <a href="projects.html" class="text-secondary text-decoration-none small">Projects</a>
+          <a href="contact.html" class="text-secondary text-decoration-none small">Contact</a>
+        </div>
+      </div>
+      <div class="text-center text-muted small mt-4 pt-3 border-top border-glass">
+        © 2026 Aarefa Rizwan. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/storage.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/admin.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      const projectId = params.get('id') || 'proj-1';
+      const project = getProjectById(projectId);
+
+      const container = document.getElementById('case-study-content');
+      if (!project) {
+        container.innerHTML = `<div class="py-5 text-center"><h2>Project Not Found</h2><a href="projects.html" class="btn-primary-custom mt-3">Back to Projects</a></div>`;
+        return;
+      }
+
+      document.title = `${project.name} | Case Study`;
+
+      const techPills = (project.technologies || []).map(t => `<span class="tech-pill" style="font-size:0.85rem; padding:0.4rem 1rem;">${t}</span>`).join('');
+      const featuresList = (project.features || ['Modular Architecture', 'High-performance Web Rendering', 'Responsive Layout', 'Clean API Integration'])
+        .map(f => `<li class="mb-2 text-secondary d-flex align-items-center gap-2"><span class="text-cyan font-bold">✓</span> ${f}</li>`)
+        .join('');
+
+      container.innerHTML = `
+        <div class="row justify-content-center mb-4">
+          <div class="col-lg-10">
+            
+            <div class="d-flex align-items-center gap-2 mb-3">
+              <span class="badge bg-dark border border-secondary text-cyan font-mono" style="padding:0.4rem 0.8rem;">${project.category}</span>
+              <span class="text-muted small font-mono">• ${project.date || '2026'}</span>
+              <span class="text-muted small font-mono">• ${project.status || 'Completed'}</span>
+            </div>
+
+            <h1 class="display-title mb-3" style="font-size: clamp(2.2rem, 5vw, 3.8rem);">${project.name}</h1>
+            <p class="text-secondary lead mb-4" style="font-size:1.15rem; line-height:1.7;">${project.shortDesc}</p>
+
+            <div class="d-flex flex-wrap gap-3 mb-5">
+              ${project.liveUrl ? `<a href="${project.liveUrl}" target="_blank" rel="noopener" class="btn-primary-custom">Live Demo ↗</a>` : ''}
+              ${project.githubUrl ? `<a href="${project.githubUrl}" target="_blank" rel="noopener" class="btn-secondary-custom">View Source Code ↗</a>` : ''}
+              <button onclick="openAdminEditProject('${project.id}')" class="btn-secondary-custom admin-only-btn" style="display:none;">✎ Edit Project</button>
+            </div>
+
+            <!-- Hero Image Banner -->
+            <div class="glass-card mb-5 p-2 overflow-hidden">
+              <img src="${project.image || 'assets/images/project-1.jpg'}" alt="${project.name}" class="img-fluid w-100" style="border-radius: var(--radius-md); max-height: 520px; object-fit: cover;" onerror="this.src='assets/images/project-1.jpg'">
+            </div>
+
+            <!-- Case Study Content Grid -->
+            <div class="row g-5">
+              <div class="col-lg-8">
+                
+                <div class="mb-5">
+                  <span class="section-subtitle">OVERVIEW</span>
+                  <h3 class="h3 mb-3">Project Description</h3>
+                  <p class="text-secondary" style="line-height:1.8;">${project.fullDesc || project.shortDesc}</p>
+                </div>
+
+                <div class="glass-card p-4 mb-5" style="background: rgba(99,102,241,0.04);">
+                  <span class="section-subtitle">THE CHALLENGE</span>
+                  <h4 class="h5 mb-2">Problem Statement</h4>
+                  <p class="text-secondary m-0" style="line-height:1.7;">${project.problem || 'Designing a scalable system capable of serving fast user updates under tight response constraints.'}</p>
+                </div>
+
+                <div class="glass-card p-4 mb-5" style="background: rgba(6,182,212,0.04);">
+                  <span class="section-subtitle">THE APPROACH</span>
+                  <h4 class="h5 mb-2">Technical Solution</h4>
+                  <p class="text-secondary m-0" style="line-height:1.7;">${project.solution || 'Implemented a decoupled client-side architecture with responsive layout components and async telemetry streams.'}</p>
+                </div>
+
+                <div class="mb-5">
+                  <span class="section-subtitle">CAPABILITIES</span>
+                  <h3 class="h3 mb-3">Key Features</h3>
+                  <ul class="list-unstyled">
+                    ${featuresList}
+                  </ul>
+                </div>
+
+              </div>
+
+              <!-- Sidebar Metadata -->
+              <div class="col-lg-4">
+                <div class="glass-card p-4 sticky-top" style="top: 6rem;">
+                  <h4 class="h5 mb-3">Tech Stack</h4>
+                  <div class="d-flex flex-wrap gap-2 mb-4">
+                    ${techPills}
+                  </div>
+
+                  <hr class="border-glass my-4">
+
+                  <h4 class="h5 mb-3">Project Status</h4>
+                  <div class="text-secondary small mb-2"><strong>Category:</strong> ${project.category}</div>
+                  <div class="text-secondary small mb-2"><strong>Status:</strong> ${project.status || 'Production Ready'}</div>
+                  <div class="text-secondary small mb-4"><strong>Client / Context:</strong> Developer Showcase</div>
+
+                  <a href="projects.html" class="btn-secondary-custom w-100 text-center">
+                    ← All Projects
+                  </a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      `;
+    });
+  </script>
+
+</body>
+</html>

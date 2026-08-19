@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aarefa Rizwan | Senior Full Stack & 3D Web Developer</title>
+  <meta name="description" content="Portfolio of Aarefa Rizwan - Full Stack & Frontend Developer crafting award-winning digital experiences, interactive WebGL applications, and clean software architecture.">
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Core Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar-custom">
+    <div class="container d-flex align-items-center justify-content-between">
+      <a href="index.html" class="brand-logo">
+        AAREFA<span class="accent-dot"></span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <div class="d-none d-lg-flex align-items-center gap-1 navbar-nav-desktop">
+        <a href="index.html" class="nav-link-custom active">HOME</a>
+        <a href="about.html" class="nav-link-custom">ABOUT</a>
+        <a href="projects.html" class="nav-link-custom">PROJECTS</a>
+        <a href="skills.html" class="nav-link-custom">SKILLS</a>
+        <a href="certificates.html" class="nav-link-custom">CERTIFICATES</a>
+        <a href="contact.html" class="nav-link-custom">CONTACT</a>
+        <a href="resume.html" class="nav-link-custom">RESUME</a>
+      </div>
+
+      <div class="d-flex align-items-center gap-3">
+        <button onclick="openAdminAddProject()" class="admin-nav-btn d-none d-md-flex">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+          Add Project
+        </button>
+
+        <button class="mobile-menu-toggle" aria-label="Toggle menu">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Offcanvas Menu Overlay -->
+  <div class="mobile-nav-overlay">
+    <a href="index.html" class="mobile-nav-link active">HOME</a>
+    <a href="about.html" class="mobile-nav-link">ABOUT</a>
+    <a href="projects.html" class="mobile-nav-link">PROJECTS</a>
+    <a href="skills.html" class="mobile-nav-link">SKILLS</a>
+    <a href="certificates.html" class="mobile-nav-link">CERTIFICATES</a>
+    <a href="contact.html" class="mobile-nav-link">CONTACT</a>
+    <a href="resume.html" class="mobile-nav-link">RESUME</a>
+    <button onclick="openAdminAddProject()" class="admin-nav-btn mt-3">
+      + Add Project
+    </button>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        
+        <!-- Left Side: Editorial Content -->
+        <div class="col-lg-6 reveal-up">
+          <div class="d-inline-flex align-items-center gap-2 mb-3 px-3 py-1 rounded-pill" style="background: rgba(6,182,212,0.08); border: 1px solid rgba(6,182,212,0.25);">
+            <span class="pulse-online-dot"></span>
+            <span style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent-cyan); letter-spacing: 0.1em;">FULL STACK / FRONTEND DEVELOPER</span>
+          </div>
+
+          <h1 class="display-title mb-3">
+            AAREFA<br>RIZWAN
+          </h1>
+
+          <p class="text-secondary lead mb-4 style-paragraph" style="max-width: 520px; font-size: 1.15rem; line-height: 1.7;">
+            Building modern digital experiences through clean code, thoughtful design, and interactive technology.
+          </p>
+
+          <div class="d-flex flex-wrap gap-3">
+            <a href="projects.html" class="btn-primary-custom">
+              VIEW PROJECTS ↗
+            </a>
+            <a href="contact.html" class="btn-secondary-custom">
+              CONTACT ME
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Side: 3D Canvas Environment -->
+        <div class="col-lg-6 position-relative">
+          <div class="hero-3d-container" id="hero-3d-wrapper">
+            <!-- Three.js renders canvas here -->
+          </div>
+
+          <!-- Floating Glass UI Cards -->
+          <div class="floating-glass-badge badge-1">CODE</div>
+          <div class="floating-glass-badge badge-2">DESIGN</div>
+          <div class="floating-glass-badge badge-3">DATA</div>
+          <div class="floating-glass-badge badge-4">WEB</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Statistics Counter Section -->
+  <section class="py-5" style="border-top: 1px solid var(--border-glass); border-bottom: 1px solid var(--border-glass); background: rgba(16, 16, 21, 0.4);">
+    <div class="container">
+      <div class="row g-4 text-center">
+        <div class="col-6 col-md-3">
+          <div class="counter-val display-title" style="font-size:2.8rem;" data-target="24" data-suffix="+">0</div>
+          <div class="text-secondary small mt-1 font-mono">PROJECTS COMPLETED</div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="counter-val display-title" style="font-size:2.8rem;" data-target="15" data-suffix="+">0</div>
+          <div class="text-secondary small mt-1 font-mono">TECH STACK TOOLS</div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="counter-val display-title" style="font-size:2.8rem;" data-target="100" data-suffix="%">0</div>
+          <div class="text-secondary small mt-1 font-mono">CLIENT SATISFACTION</div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="counter-val display-title" style="font-size:2.8rem;" data-target="4" data-suffix="+">0</div>
+          <div class="text-secondary small mt-1 font-mono">YEARS EXPERIMENTING</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects Preview -->
+  <section class="py-5 my-5">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row align-items-md-end justify-content-between mb-5">
+        <div>
+          <span class="section-subtitle">SELECTED WORK</span>
+          <h2 class="section-title">Featured Projects</h2>
+        </div>
+        <a href="projects.html" class="btn-secondary-custom mt-3 mt-md-0">
+          View All Projects →
+        </a>
+      </div>
+
+      <!-- Project Cards Grid -->
+      <div class="row g-4" id="projects-grid-container">
+        <!-- Injected dynamically by projects.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action Banner -->
+  <section class="py-5">
+    <div class="container">
+      <div class="glass-card p-5 text-center position-relative overflow-hidden" style="background: linear-gradient(135deg, rgba(99,102,241,0.1) 0%, rgba(6,182,212,0.05) 100%);">
+        <span class="section-subtitle">LET'S COLLABORATE</span>
+        <h2 class="display-title mb-3" style="font-size: 2.8rem;">Have a project in mind?</h2>
+        <p class="text-secondary mb-4 mx-auto" style="max-width: 550px;">
+          Available for freelance commissions, full-stack software development, and technical consulting.
+        </p>
+        <div class="d-flex justify-content-center gap-3">
+          <a href="contact.html" class="btn-primary-custom">
+            Start A Conversation ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-custom">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+        <div>
+          <span class="brand-logo" style="font-size:1.1rem;">AAREFA RIZWAN</span>
+          <p class="text-muted small m-0 mt-1">Building modern, responsive digital software experiences.</p>
+        </div>
+        <div class="d-flex align-items-center gap-4">
+          <a href="about.html" class="text-secondary text-decoration-none small">About</a>
+          <a href="projects.html" class="text-secondary text-decoration-none small">Projects</a>
+          <a href="contact.html" class="text-secondary text-decoration-none small">Contact</a>
+          <button onclick="openAdminAddProject()" class="admin-nav-btn">CMS Admin</button>
+        </div>
+      </div>
+      <div class="text-center text-muted small mt-4 pt-3 border-top border-glass">
+        © 2026 Aarefa Rizwan. Crafted with precision and Three.js.
+      </div>
+    </div>
+  </footer>
+
+  <!-- External Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  
+  <!-- Custom Application Scripts -->
+  <script src="js/storage.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/three-scene.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/admin.js"></script>
+
+</body>
+</html>

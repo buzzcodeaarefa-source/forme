@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me | Aarefa Rizwan</title>
+  <meta name="description" content="Learn about Aarefa Rizwan, background, software development methodology, career journey, and technical focus areas.">
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar-custom">
+    <div class="container d-flex align-items-center justify-content-between">
+      <a href="index.html" class="brand-logo">
+        AAREFA<span class="accent-dot"></span>
+      </a>
+
+      <div class="d-none d-lg-flex align-items-center gap-1 navbar-nav-desktop">
+        <a href="index.html" class="nav-link-custom">HOME</a>
+        <a href="about.html" class="nav-link-custom active">ABOUT</a>
+        <a href="projects.html" class="nav-link-custom">PROJECTS</a>
+        <a href="skills.html" class="nav-link-custom">SKILLS</a>
+        <a href="certificates.html" class="nav-link-custom">CERTIFICATES</a>
+        <a href="contact.html" class="nav-link-custom">CONTACT</a>
+        <a href="resume.html" class="nav-link-custom">RESUME</a>
+      </div>
+
+      <div class="d-flex align-items-center gap-3">
+        <button onclick="openAdminAddProject()" class="admin-nav-btn d-none d-md-flex">+ Add Project</button>
+        <button class="mobile-menu-toggle" aria-label="Toggle menu">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-nav-overlay">
+    <a href="index.html" class="mobile-nav-link">HOME</a>
+    <a href="about.html" class="mobile-nav-link active">ABOUT</a>
+    <a href="projects.html" class="mobile-nav-link">PROJECTS</a>
+    <a href="skills.html" class="mobile-nav-link">SKILLS</a>
+    <a href="certificates.html" class="mobile-nav-link">CERTIFICATES</a>
+    <a href="contact.html" class="mobile-nav-link">CONTACT</a>
+    <a href="resume.html" class="mobile-nav-link">RESUME</a>
+  </div>
+
+  <!-- Main Content -->
+  <main style="padding-top: 8rem; min-height: 80vh;">
+    
+    <!-- Hero / Profile Intro -->
+    <section class="container mb-5 pb-4">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5 reveal-up">
+          <div class="glass-card p-3 position-relative" style="border-radius: var(--radius-lg);">
+            <img src="assets/images/profile.jpg" alt="Aarefa Rizwan Profile" class="img-fluid w-100" style="border-radius: calc(var(--radius-lg) - 8px); object-fit: cover; aspect-ratio: 4/5;" onerror="this.src='assets/images/project-1.jpg'">
+            <div class="position-absolute bottom-0 start-0 m-4 p-3 glass-card" style="background: rgba(10,10,15,0.85); backdrop-filter: blur(12px);">
+              <span class="d-block font-mono text-cyan small">AAREFA RIZWAN</span>
+              <span class="small text-secondary">Full Stack Developer</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7 reveal-up">
+          <span class="section-subtitle">ABOUT ME</span>
+          <h1 class="section-title mb-4">Architecting sleek software with purpose and visual flair.</h1>
+          <p class="text-secondary lead mb-4" style="font-size: 1.15rem; line-height: 1.8;">
+            I am Aarefa, a developer focused on creating modern, responsive and interactive digital experiences. I specialize in bridging full-stack software architecture with high-end interactive 3D web design.
+          </p>
+          <p class="text-secondary mb-4" style="line-height: 1.7;">
+            My philosophy revolves around code clarity, performance optimization, and refined aesthetics. Whether building real-time SaaS analytics platforms, browser IDE tooling, or WebGL spatial graphics, I strive for clean architecture and human-centered design.
+          </p>
+
+          <div class="d-flex flex-wrap gap-3 pt-2">
+            <a href="resume.html" class="btn-primary-custom">
+              View Detailed Resume ↗
+            </a>
+            <a href="contact.html" class="btn-secondary-custom">
+              Get In Touch
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Philosophy Cards -->
+    <section class="py-5" style="background: rgba(16, 16, 21, 0.4); border-top: 1px solid var(--border-glass); border-bottom: 1px solid var(--border-glass);">
+      <div class="container">
+        <div class="row g-4">
+          
+          <div class="col-md-4 reveal-card">
+            <div class="glass-card p-4 h-100">
+              <span class="section-subtitle">01 / PRINCIPLE</span>
+              <h3 class="h4 mb-3">My Approach</h3>
+              <p class="text-secondary small m-0" style="line-height: 1.7;">
+                I prioritize deep understanding of problem domains before writing code. Modular component design, strong type safety, and seamless responsive layouts ensure longevity.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4 reveal-card">
+            <div class="glass-card p-4 h-100">
+              <span class="section-subtitle">02 / CAPABILITIES</span>
+              <h3 class="h4 mb-3">What I Do</h3>
+              <p class="text-secondary small m-0" style="line-height: 1.7;">
+                Building end-to-end full-stack applications, interactive 3D web interfaces (Three.js/WebGL), RESTful backend services, database design, and UI component design systems.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4 reveal-card">
+            <div class="glass-card p-4 h-100">
+              <span class="section-subtitle">03 / HORIZON</span>
+              <h3 class="h4 mb-3">Current Focus</h3>
+              <p class="text-secondary small m-0" style="line-height: 1.7;">
+                Deepening expertise in real-time WebGL graphics rendering shaders, high-throughput asynchronous data pipelines, and progressive web application performance.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- My Journey Timeline -->
+    <section class="py-5 my-5 container">
+      <div class="text-center max-w-600 mx-auto mb-5">
+        <span class="section-subtitle">EVOLUTION</span>
+        <h2 class="section-title">My Journey</h2>
+        <p class="text-secondary">A continuous progression of technical learning and software creation.</p>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="timeline-track">
+            
+            <div class="timeline-item reveal-up">
+              <div class="timeline-dot"></div>
+              <div class="glass-card p-4">
+                <span class="section-subtitle">STEP 01 — FOUNDATION</span>
+                <h3 class="h5 mb-2">Learning</h3>
+                <p class="text-secondary small m-0">Mastering HTML5, CSS3, JavaScript ES6+, data structures, algorithms, and fundamental computer science principles.</p>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal-up">
+              <div class="timeline-dot"></div>
+              <div class="glass-card p-4">
+                <span class="section-subtitle">STEP 02 — PRACTICE</span>
+                <h3 class="h5 mb-2">Building</h3>
+                <p class="text-secondary small m-0">Constructing full-stack web applications with Python, Flask, Bootstrap 5, SQL databases, and responsive grid layouts.</p>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal-up">
+              <div class="timeline-dot"></div>
+              <div class="glass-card p-4">
+                <span class="section-subtitle">STEP 03 — INNOVATION</span>
+                <h3 class="h5 mb-2">Experimenting</h3>
+                <p class="text-secondary small m-0">Integrating 3D spatial web environments with Three.js, GSAP motion keyframes, and custom dark mode glassmorphism UI components.</p>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal-up">
+              <div class="timeline-dot"></div>
+              <div class="glass-card p-4">
+                <span class="section-subtitle">STEP 04 — MASTERY</span>
+                <h3 class="h5 mb-2">Developing</h3>
+                <p class="text-secondary small m-0">Engineering client-side CMS workflows, state management systems, and high-performance WebGL graphics.</p>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal-up">
+              <div class="timeline-dot"></div>
+              <div class="glass-card p-4">
+                <span class="section-subtitle">STEP 05 — PRESENT & BEYOND</span>
+                <h3 class="h5 mb-2">Creating</h3>
+                <p class="text-secondary small m-0">Delivering production-ready, client-grade digital portfolios and scalable web software systems.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-custom">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+        <div>
+          <span class="brand-logo" style="font-size:1.1rem;">AAREFA RIZWAN</span>
+          <p class="text-muted small m-0 mt-1">Building modern, responsive digital software experiences.</p>
+        </div>
+        <div class="d-flex align-items-center gap-4">
+          <a href="index.html" class="text-secondary text-decoration-none small">Home</a>
+          <a href="projects.html" class="text-secondary text-decoration-none small">Projects</a>
+          <a href="contact.html" class="text-secondary text-decoration-none small">Contact</a>
+          <button onclick="openAdminAddProject()" class="admin-nav-btn">CMS Admin</button>
+        </div>
+      </div>
+      <div class="text-center text-muted small mt-4 pt-3 border-top border-glass">
+        © 2026 Aarefa Rizwan. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/storage.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/admin.js"></script>
+
+</body>
+</html>

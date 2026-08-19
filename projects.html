@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects Showcase | Aarefa Rizwan</title>
+  <meta name="description" content="Explore selected software engineering projects, web apps, WebGL graphics, and mobile tools built by Aarefa Rizwan.">
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar-custom">
+    <div class="container d-flex align-items-center justify-content-between">
+      <a href="index.html" class="brand-logo">
+        AAREFA<span class="accent-dot"></span>
+      </a>
+
+      <div class="d-none d-lg-flex align-items-center gap-1 navbar-nav-desktop">
+        <a href="index.html" class="nav-link-custom">HOME</a>
+        <a href="about.html" class="nav-link-custom">ABOUT</a>
+        <a href="projects.html" class="nav-link-custom active">PROJECTS</a>
+        <a href="skills.html" class="nav-link-custom">SKILLS</a>
+        <a href="certificates.html" class="nav-link-custom">CERTIFICATES</a>
+        <a href="contact.html" class="nav-link-custom">CONTACT</a>
+        <a href="resume.html" class="nav-link-custom">RESUME</a>
+      </div>
+
+      <div class="d-flex align-items-center gap-3">
+        <button onclick="openAdminAddProject()" class="btn-primary-custom d-none d-md-flex" style="padding:0.45rem 1.1rem; font-size:0.85rem;">
+          + Add Project
+        </button>
+        <button class="mobile-menu-toggle" aria-label="Toggle menu">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-nav-overlay">
+    <a href="index.html" class="mobile-nav-link">HOME</a>
+    <a href="about.html" class="mobile-nav-link">ABOUT</a>
+    <a href="projects.html" class="mobile-nav-link active">PROJECTS</a>
+    <a href="skills.html" class="mobile-nav-link">SKILLS</a>
+    <a href="certificates.html" class="mobile-nav-link">CERTIFICATES</a>
+    <a href="contact.html" class="mobile-nav-link">CONTACT</a>
+    <a href="resume.html" class="mobile-nav-link">RESUME</a>
+    <button onclick="openAdminAddProject()" class="btn-primary-custom mt-3">
+      + Add Project
+    </button>
+  </div>
+
+  <main style="padding-top: 8rem; min-height: 85vh;">
+    <div class="container">
+      
+      <!-- Page Header -->
+      <div class="d-flex flex-column flex-md-row align-items-md-end justify-content-between mb-5">
+        <div>
+          <span class="section-subtitle">PORTFOLIO</span>
+          <h1 class="display-title" style="font-size: clamp(2.5rem, 5vw, 4rem);">Selected Work</h1>
+          <p class="text-secondary mb-0 mt-2" style="max-width: 550px;">
+            A curated showcase of web platforms, mobile applications, 3D experiments, and software systems.
+          </p>
+        </div>
+
+        <button onclick="openAdminAddProject()" class="btn-primary-custom mt-4 mt-md-0">
+          + Add New Project
+        </button>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="d-flex flex-wrap align-items-center gap-2 mb-5 pb-3 border-bottom border-glass">
+        <button class="filter-btn active" data-filter="ALL">ALL</button>
+        <button class="filter-btn" data-filter="WEB">WEB</button>
+        <button class="filter-btn" data-filter="APP">APP</button>
+        <button class="filter-btn" data-filter="DESIGN">DESIGN</button>
+        <button class="filter-btn" data-filter="DATA">DATA</button>
+        <button class="filter-btn" data-filter="OTHER">OTHER</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="row g-4" id="projects-grid-container">
+        <!-- Rendered dynamically by js/projects.js -->
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-custom">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+        <div>
+          <span class="brand-logo" style="font-size:1.1rem;">AAREFA RIZWAN</span>
+          <p class="text-muted small m-0 mt-1">Building modern, responsive digital software experiences.</p>
+        </div>
+        <div class="d-flex align-items-center gap-4">
+          <a href="index.html" class="text-secondary text-decoration-none small">Home</a>
+          <a href="about.html" class="text-secondary text-decoration-none small">About</a>
+          <a href="contact.html" class="text-secondary text-decoration-none small">Contact</a>
+          <button onclick="openAdminAddProject()" class="admin-nav-btn">CMS Admin</button>
+        </div>
+      </div>
+      <div class="text-center text-muted small mt-4 pt-3 border-top border-glass">
+        © 2026 Aarefa Rizwan. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/storage.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/admin.js"></script>
+
+</body>
+</html>

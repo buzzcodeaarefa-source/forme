@@ -1,0 +1,141 @@
+/* 
+   AAREFA RIZWAN - RESPONSIVE LAYOUT ENGINE & MOBILE MENU
+*/
+
+/* Mobile Offcanvas Overlay Nav */
+.mobile-nav-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: var(--bg-dark);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.mobile-nav-overlay.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.mobile-nav-link {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.mobile-nav-link:hover,
+.mobile-nav-link.active {
+  color: var(--text-primary);
+  transform: translateX(6px);
+}
+
+.mobile-menu-toggle {
+  background: transparent;
+  border: 1px solid var(--border-glass);
+  color: var(--text-primary);
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Breakpoint 1280px (Laptops) */
+@media (max-width: 1280px) {
+  .hero-3d-container {
+    height: 460px;
+  }
+}
+
+/* Breakpoint 1024px (Tablets / Small Laptops) */
+@media (max-width: 1024px) {
+  .navbar-nav-desktop {
+    display: none !important;
+  }
+  
+  .mobile-menu-toggle {
+    display: flex !important;
+  }
+  
+  .hero-section {
+    padding-top: 5rem;
+    min-height: auto;
+    padding-bottom: 4rem;
+  }
+
+  .hero-3d-container {
+    height: 380px;
+    margin-top: 1.5rem;
+  }
+  
+  .badge-1, .badge-2, .badge-3, .badge-4 {
+    scale: 0.85;
+  }
+}
+
+/* Breakpoint 768px (Tablets & Large Phones) */
+@media (max-width: 768px) {
+  .display-title {
+    font-size: 2.8rem;
+  }
+  
+  .section-title {
+    font-size: 2rem;
+  }
+  
+  .hero-3d-container {
+    height: 320px;
+  }
+  
+  .floating-glass-badge {
+    display: none; /* Hide floating badges on smaller screens to prevent clutter */
+  }
+
+  .btn-primary-custom, .btn-secondary-custom {
+    width: 100%;
+  }
+
+  .timeline-track {
+    padding-left: 1.25rem;
+  }
+
+  .timeline-dot {
+    left: -1.65rem;
+  }
+  
+  .toast-container {
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+  }
+}
+
+/* Breakpoint 430px & smaller (Mobile Devices) */
+@media (max-width: 430px) {
+  .display-title {
+    font-size: 2.3rem;
+  }
+  
+  .hero-3d-container {
+    height: 260px;
+  }
+  
+  .modal-custom-content {
+    padding: 1.25rem;
+  }
+}

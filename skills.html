@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Technical Skills & Capabilities | Aarefa Rizwan</title>
+  <meta name="description" content="Technical skill set, programming languages, web frameworks, database systems, and developer tooling of Aarefa Rizwan.">
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar-custom">
+    <div class="container d-flex align-items-center justify-content-between">
+      <a href="index.html" class="brand-logo">
+        AAREFA<span class="accent-dot"></span>
+      </a>
+
+      <div class="d-none d-lg-flex align-items-center gap-1 navbar-nav-desktop">
+        <a href="index.html" class="nav-link-custom">HOME</a>
+        <a href="about.html" class="nav-link-custom">ABOUT</a>
+        <a href="projects.html" class="nav-link-custom">PROJECTS</a>
+        <a href="skills.html" class="nav-link-custom active">SKILLS</a>
+        <a href="certificates.html" class="nav-link-custom">CERTIFICATES</a>
+        <a href="contact.html" class="nav-link-custom">CONTACT</a>
+        <a href="resume.html" class="nav-link-custom">RESUME</a>
+      </div>
+
+      <div class="d-flex align-items-center gap-3">
+        <button onclick="openAdminAddProject()" class="admin-nav-btn d-none d-md-flex">+ Add Project</button>
+        <button class="mobile-menu-toggle" aria-label="Toggle menu">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-nav-overlay">
+    <a href="index.html" class="mobile-nav-link">HOME</a>
+    <a href="about.html" class="mobile-nav-link">ABOUT</a>
+    <a href="projects.html" class="mobile-nav-link">PROJECTS</a>
+    <a href="skills.html" class="mobile-nav-link active">SKILLS</a>
+    <a href="certificates.html" class="mobile-nav-link">CERTIFICATES</a>
+    <a href="contact.html" class="mobile-nav-link">CONTACT</a>
+    <a href="resume.html" class="mobile-nav-link">RESUME</a>
+  </div>
+
+  <main style="padding-top: 8rem; min-height: 85vh;">
+    <div class="container">
+      
+      <!-- Page Title -->
+      <div class="mb-5">
+        <span class="section-subtitle">CAPABILITIES</span>
+        <h1 class="display-title">Technical Matrix</h1>
+        <p class="text-secondary" style="max-width: 550px;">
+          An interactive overview of technologies, engineering languages, frameworks, and developer toolchains.
+        </p>
+      </div>
+
+      <!-- Category 1: Frontend & 3D Web -->
+      <div class="mb-5">
+        <h2 class="h3 mb-4 d-flex align-items-center gap-2">
+          <span class="accent-dot"></span> FRONTEND & 3D GRAPHICS
+        </h2>
+        <div class="row g-4">
+          
+          <div class="col-md-6 col-lg-4 reveal-card">
+            <div class="glass-card skill-card h-100">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <h3 class="h5 m-0">JavaScript (ES6+)</h3>
+                <span class="font-mono text-cyan">95%</span>
+              </div>
+              <p class="text-secondary small mb-3">Asynchronous programming, closures, Web APIs, DOM optimization, custom state event handlers.</p>
+              <div class="skill-progress-bar">
+                <div class="skill-progress-fill" style="width: 95%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal-card">
+            <div class="glass-card skill-card h-100">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <h3 class="h5 m-0">Three.js / WebGL</h3>
+                <span class="font-mono text-cyan">88%</span>
+              </div>
+              <p class="text-secondary small mb-3">3D geometry mesh rendering, custom PBR glass materials, particle systems, orbital cameras, mouse raycasting.</p>
+              <div class="skill-progress-bar">
+                <div class="skill-progress-fill" style="width: 88%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal-card">
+            <div class="glass-card skill-card h-100">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <h3 class="h5 m-0">HTML5 & CSS3</h3>
+                <span class="font-mono text-cyan">98%</span>
+              </div>
+              <p class="text-secondary small mb-3">Semantic markup, CSS Grid & Flexbox, custom design tokens, dark glassmorphism, responsive media queries.</p>
+              <div class="skill-progress-bar">
+                <div class="skill-progress-fill" style="width: 98%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal-card">
+            <div class="glass-card skill-card h-100">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <h3 class="h5 m-0">Bootstrap 5</h3>
+                <span class="font-mono text-cyan">92%</span>
+              </div>
+              <p class="text-secondary small mb-3">Responsive 12-column grid layout, offcanvas drawers, modal overlays, flexbox alignment utilities.</p>
+              <div class="skill-progress-bar">
+                <div class="skill-progress-fill" style="width: 92%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal-card">
+            <div class="glass-card skill-card h-100">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <h3 class="h5 m-0">GSAP & ScrollTrigger</h3>
+                <span class="font-mono text-cyan">85%</span>
+              </div>
+              <p class="text-secondary small mb-3">Text reveal keyframes, parallax scroll triggers, timeline sequencing, smooth UI micro-interactions.</p>
+              <div class="skill-progress-bar">
+                <div class="skill-progress-fill" style="width: 85%;"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Category 2: Backend & Programming -->
+      <div class="mb-5">
+        <h2 class="h3 mb-4 d-flex align-items-center gap-2">
+          <span class="accent-dot" style="background:var(--accent-violet);"></span> BACKEND & PROGRAMMING
+        </h2>
+        <div class="row g-4">
+          
+          <div class="col-md-6 col-lg-4 reveal-card">
+            <div class="glass-card skill-card h-100">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <h3 class="h5 m-0">Python</h3>
+                <span class="font-mono text-cyan">90%</span>
+              </div>
+              <p class="text-secondary small mb-3">Object-oriented programming, data structures, RESTful API design, scripting, file I/O operations.</p>
+              <div class="skill-progress-bar">
+                <div class="skill-progress-fill" style="width: 90%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal-card">
+            <div class="glass-card skill-card h-100">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <h3 class="h5 m-0">Flask / Microservices</h3>
+                <span class="font-mono text-cyan">86%</span>
+              </div>
+              <p class="text-secondary small mb-3">Lightweight web server routing, JSON API endpoints, authentication middleware, CORS handling.</p>
+              <div class="skill-progress-bar">
+                <div class="skill-progress-fill" style="width: 86%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal-card">
+            <div class="glass-card skill-card h-100">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <h3 class="h5 m-0">REST APIs & JSON</h3>
+                <span class="font-mono text-cyan">94%</span>
+              </div>
+              <p class="text-secondary small mb-3">HTTP protocol standards, status codes, payload serialization, client-side fetch, error handling.</p>
+              <div class="skill-progress-bar">
+                <div class="skill-progress-fill" style="width: 94%;"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Category 3: Database, Tools & Data -->
+      <div class="mb-5">
+        <h2 class="h3 mb-4 d-flex align-items-center gap-2">
+          <span class="accent-dot" style="background:var(--accent-emerald);"></span> DATABASE & DATA ANALYSIS
+        </h2>
+        <div class="row g-4">
+          
+          <div class="col-md-6 col-lg-4 reveal-card">
+            <div class="glass-card skill-card h-100">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <h3 class="h5 m-0">SQL & Relational DBs</h3>
+                <span class="font-mono text-cyan">88%</span>
+              </div>
+              <p class="text-secondary small mb-3">Relational schema design, JOIN queries, indexing, data normalization, transactional integrity.</p>
+              <div class="skill-progress-bar">
+                <div class="skill-progress-fill" style="width: 88%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal-card">
+            <div class="glass-card skill-card h-100">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <h3 class="h5 m-0">Pandas & NumPy</h3>
+                <span class="font-mono text-cyan">82%</span>
+              </div>
+              <p class="text-secondary small mb-3">Dataframe manipulation, statistical aggregation, data cleaning, matrix transformations.</p>
+              <div class="skill-progress-bar">
+                <div class="skill-progress-fill" style="width: 82%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal-card">
+            <div class="glass-card skill-card h-100">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <h3 class="h5 m-0">Git & GitHub</h3>
+                <span class="font-mono text-cyan">92%</span>
+              </div>
+              <p class="text-secondary small mb-3">Branching strategies, pull request workflows, merge conflict resolution, version tags.</p>
+              <div class="skill-progress-bar">
+                <div class="skill-progress-fill" style="width: 92%;"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-custom">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+        <div>
+          <span class="brand-logo" style="font-size:1.1rem;">AAREFA RIZWAN</span>
+          <p class="text-muted small m-0 mt-1">Building modern, responsive digital software experiences.</p>
+        </div>
+        <div class="d-flex align-items-center gap-4">
+          <a href="index.html" class="text-secondary text-decoration-none small">Home</a>
+          <a href="projects.html" class="text-secondary text-decoration-none small">Projects</a>
+          <a href="contact.html" class="text-secondary text-decoration-none small">Contact</a>
+        </div>
+      </div>
+      <div class="text-center text-muted small mt-4 pt-3 border-top border-glass">
+        © 2026 Aarefa Rizwan. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/storage.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/admin.js"></script>
+
+</body>
+</html>
